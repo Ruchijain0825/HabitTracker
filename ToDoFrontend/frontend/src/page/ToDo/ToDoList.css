@@ -1,0 +1,311 @@
+.to-do-container
+{
+    width:50%;
+    height:620px;
+  
+    background:rgb(194, 227, 255);
+
+    left:50%;
+    transform: translate(7%,1%);   
+
+}
+.segmentlist
+{
+    width:100%;
+    height:60px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: row;
+    gap:20px;
+
+    
+    
+    
+   
+}
+.segmentlist li h6{
+   padding:12px 12px;
+   background: #daebf7;
+
+     border-radius: 16px;
+   box-shadow:0px 1px 0px 1px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.segmentlist li h6:hover {
+  transform: scale(1.1); /* button 10% bada ho jaayega */
+  background-color: rgb(108, 186, 255); /* thoda darker color */
+}
+
+.smile{
+    display:flex;
+    flex-direction: row;
+    gap:10px;
+}
+
+
+
+
+
+/* .input-fields
+{
+    display:flex;
+    background-color: white;
+    
+    border-radius:45px;
+    box-shadow:0px 1px 1px 2px rgba(0,0,0,0.2);
+    flex-direction: row;
+    width:100%;
+    height:80px;
+    background-color:aliceblue;
+} */
+/* input
+{
+    width: 70%;
+    height:40px;
+    margin-left:30px;
+    margin-top:10px;
+    background-color: aliceblue;
+      border:none;
+     outline:0;
+  
+} */
+/* #button
+{
+   
+    padding:10px 24px;
+    background-color: aliceblue;
+} */
+.to-do-container img 
+{
+    width:70px;
+}
+.to-do-container #cleaning
+{
+    right:100px;
+}
+/* .litags li
+{
+    list-style: none;
+}
+.my-tracking-habits .routine
+{
+    width:100%;
+    height:50px;
+    background-color: white;
+    border-radius: 23px;
+    padding:12px 12px;
+    list-style-type: none;
+    margin-top:12px;
+    
+    box-shadow: 1px 0px 1px 0px rgba(0,0,0,0.9);
+
+}
+.my-tracking-habits img{
+    width:20px;
+}
+.heart 
+{
+    margin-left:50%;
+} */
+
+.trackinghabits {
+  
+  margin-top: 20px; /* instead of margin-top */
+}
+.my-tracking-habits .routine
+{
+    list-style-type: none;
+    max-width:100%;
+    height:50px;
+    background-color: white;
+   
+    padding:2px 12px;
+    list-style-type: none;
+    margin-top:12px;
+    
+    box-shadow: 0px 0px 1px 0px rgba(0,0,0,0.6);
+
+}
+.my-tracking-habits .routine:hover
+{
+    background-color: #77c6ff;
+     transition: transform 0.3s ease, background-color 0.3s ease;
+
+
+
+ 
+}
+
+
+  .my-tracking-habits .routine
+{
+   
+    display:flex;
+    gap:30%;
+    user-select:none;
+    cursor:pointer;
+    position:relative;
+ 
+
+ 
+   
+
+  
+}
+.routine img{
+    width:20px;
+    height:20px;
+    margin-left:40%;
+} 
+
+.my-tracking-habits li {
+  display: grid;
+  grid-template-columns: 1fr auto; /* Left = text, right = icons */
+  align-items: center;             /* Vertical center */
+  gap: 2px;
+}
+.blueheart {
+  position: absolute;
+  right:4%;
+  top:5px;
+  font-size:2px;
+  line-height:40px;
+  text-align:center;
+
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+/* .segments {
+  
+   
+
+    margin-top:12px;
+   
+}
+
+
+.segments .image
+{
+    width:30px;
+    margin-top:10px;
+    margin-left:53px;
+    
+} */
+.hitlike
+{
+      position: absolute;
+      
+  line-height:13px;
+  text-align:center;
+   left:80%;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+/* .hitlike::before{
+    content:"➕"
+} */
+.smilelist
+{
+    width:80%;
+   
+    display:flex;
+    flex-direction: row;
+   
+   gap:10px;
+}
+.smileitem{
+    width:85px;
+    height:45px;
+    
+}
+
+
+.text
+{
+    margin-top:50%;
+}
+.routine:hover
+{
+    background: linear-gradient(180, #FFFFFF, #57C785, #EDDD53);
+}
+.text{
+    margin-top:80px;
+    margin-left:20px;
+}
+.smile
+{
+     width:100%;
+    height:60px;
+    display:flex;
+    
+    gap:12px;
+   justify-content: center;
+   text-align: center;
+   align-items: center;
+    
+}
+.smileicons {
+   padding:12px 12px;
+   background: #daebf7;
+
+   border-radius: 16px;
+   box-shadow:0px 1px 0px 1px rgba(0,0,0,0.1);
+   transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.smileicons:hover {
+  transform: scale(1.1); /* button 10% bada ho jaayega */
+  background-color: rgb(108, 186, 255); /* thoda darker color */
+}
+
+.green
+{
+    z-index:-5
+}
+.logoutclass
+{
+   display:flex;
+   justify-content: center;
+   text-align: center;
+   align-items: center;
+    
+}
+.logout{
+  background-color: #77c6ff;
+  border-radius: 3px;
+  padding:10px 20px;
+  box-shadow: 0px 0px 0px 0px rgba(0,0,0,0.2);
+   transition: transform 0.3s ease, background-color 0.3s ease;
+}
+.logout:hover{
+ transform: scale(1.1); 
+  background-color: rgb(108, 186, 255); 
+}
+/* Default (desktop) */
+.to-do-container {
+  width: 60%;
+  margin: auto;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .to-do-container {
+    width: 80%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .to-do-container {
+    width: 95%;
+  }
+
+  .smileicons {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,72 @@
+.login-popup
+{
+    position:absolute;
+    z-index:1;
+    width:100%;
+    height:100%;
+    background-color:rgb(125, 177, 223);
+    display:grid;
+    background-image:url('ToDoFrontend/frontend/src/assets/cleaning.png');
+}
+.login-popup-container
+{
+    place-self: center;
+    width:max(23vw,330px);
+    color:#808080;
+    background-color: white;
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+    padding:25px 30px;
+    border-radius:8px;
+    font-size:14px;
+    animation:fadeIn 0.5s;
+}
+.login-popup-title
+{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:rgb(79, 164, 238);
+}
+.login-popup-title img{
+    width:16px;
+    cursor:pointer;
+}
+.login-popup-inputs
+{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+
+}
+.login-popup-container button{
+    border:none;
+    padding:10px;
+    border-radius:4px;
+    color:white;
+    background-color: rgb(165, 213, 255);
+    font-size:15px;
+    cursor:pointer;
+}
+.login-popup-container button:hover{
+      background-color: rgb(98, 182, 254);
+}
+.login-popup-condition
+{
+    display:flex;
+    align-items: start;
+    gap:8px;
+    margin-top:15px;
+}
+.login-popup-condition input{
+    margin-top:5px;
+    border:1px solid rgb(61, 165, 255)
+}
+
+.login-popup p span 
+{
+    color:rgb(165, 213, 255);
+    font-weight: 500;
+    cursor:pointer;
+}

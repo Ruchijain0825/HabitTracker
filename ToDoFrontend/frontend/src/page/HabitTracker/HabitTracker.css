@@ -1,0 +1,55 @@
+.tracked
+{
+    width:700px;
+    height:600px;
+    background-color: white;
+    margin-top:100px;
+    margin-left:400px;
+}
+.habits-tracker h3{
+    text-align: center;;
+
+}
+.habits-tracker .tracked-item 
+{
+    width:400px;
+    height:30px;
+    background-color: rgb(202, 231, 255);
+    margin-left: 150px;
+    margin-top:2px;
+}
+
+
+.inputtext h3{
+    text-align: center;
+}
+.inputtextfield .manuallist
+{
+    width:400px;
+    height:30px;
+    background-color:rgb(202, 231, 255);
+    margin-left: 150px;
+    margin-top:2px
+}
+.todaymood h3{
+    text-align: center;
+}
+.todaymood .mood
+{
+    margin-left:250px;
+    color:rgb(2, 82, 151)
+}
+.subTotal
+{
+    width:400px;
+    height:80px;
+    background-color:rgb(202, 231, 255);
+    margin-left:150px;
+    margin-top:12px;
+}
+.exithabit
+{
+    width:40px;
+    height:20px;
+    margin-left:600px;
+}

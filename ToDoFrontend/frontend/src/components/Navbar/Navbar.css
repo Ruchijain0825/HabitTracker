@@ -1,0 +1,26 @@
+
+.container
+{
+     display:flex;
+    align-items: right;
+    justify-content: right;
+    gap:433px;
+    background-color: aliceblue;
+}
+.navbar-right
+{
+     width:100%;
+    height:30px;
+    background-color: aliceblue;
+   
+}
+
+ button{
+    border: none;
+    padding:16px 25px;
+    border-radius:24px;
+    display:flex;
+    text-align: center;
+    align-items: center;
+    
+}
